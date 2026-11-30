@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./assets/brutalez.png" width="250px" height="250px" alt="Brutalez" />
-</p>
+  <img src="./../assets/brutalez.png" width="250px" height="250px" alt="Brutalez" />
 
 # Brutalez
 
