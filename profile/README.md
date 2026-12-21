@@ -4,6 +4,8 @@
 
 **Every brutal game makes it easier, sooner or later.**
 
+[Support us on Ko-fi ☕](https://ko-fi.com/alimnfl)
+
 Brutalez is an independent software engineering organization focused on building practical, lightweight, and developer-friendly software.
 
 We explore ideas, solve engineering problems, and turn them into reusable tools, libraries, and applications. Our work spans software engineering, developer tooling, and applied AI.
